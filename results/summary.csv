@@ -1,0 +1,14 @@
+measure,value
+"scan rms, mm",0.1021
+"scan within 0.25 mm, %",97.6333
+"scan worst, mm",0.4178
+"gauge share of study variation, %",23.1265
+distinct categories,5
+"yield load mean, N",866.3279
+"yield load lower 95/95 bound, N",784.7608
+yield load meets 800 N,False
+"tilt noise floor, 12 points, r 20 mm, 0.02 mm probe, deg",0.0415
+"stack worst case, mm",0.3
+"stack root sum square, mm",0.1581
+parts for 95/95 with zero failures,59
+"k for n=12, 95/95, two sided",3.1633

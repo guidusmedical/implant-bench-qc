@@ -1,0 +1,33 @@
+part,check,value,limit,pass
+as designed,watertight,True,True,True
+as designed,consistent winding,True,True,True
+as designed,separate bodies,1,1,True
+as designed,size x,50.0,50 +/- 0.2,True
+as designed,size y,30.0,30 +/- 0.2,True
+as designed,size z,40.0,40 +/- 0.2,True
+as designed,volume error %,0.0,+/- 1,True
+as designed,"wall, 1st percentile",5.0,>= 4.5,True
+missing triangle,watertight,False,True,False
+missing triangle,consistent winding,True,True,True
+missing triangle,separate bodies,1,1,True
+missing triangle,size x,50.0,50 +/- 0.2,True
+missing triangle,size y,30.0,30 +/- 0.2,True
+missing triangle,size z,40.0,40 +/- 0.2,True
+missing triangle,volume error %,,needs a closed mesh,False
+missing triangle,"wall, 1st percentile",,needs a closed mesh,False
+printed 1% small,watertight,True,True,True
+printed 1% small,consistent winding,True,True,True
+printed 1% small,separate bodies,1,1,True
+printed 1% small,size x,49.5,50 +/- 0.2,False
+printed 1% small,size y,29.7,30 +/- 0.2,False
+printed 1% small,size z,39.6,40 +/- 0.2,False
+printed 1% small,volume error %,-2.97,+/- 1,False
+printed 1% small,"wall, 1st percentile",4.95,>= 4.5,True
+wall too thin,watertight,True,True,True
+wall too thin,consistent winding,True,True,True
+wall too thin,separate bodies,1,1,True
+wall too thin,size x,50.0,50 +/- 0.2,True
+wall too thin,size y,30.0,30 +/- 0.2,True
+wall too thin,size z,40.0,40 +/- 0.2,True
+wall too thin,volume error %,-19.04,+/- 1,False
+wall too thin,"wall, 1st percentile",4.0,>= 4.5,False
