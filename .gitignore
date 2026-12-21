@@ -1,0 +1,12 @@
+# Device geometry and test records never go in the repository
+*.step
+*.stp
+*.sldprt
+*.sldasm
+*.slddrw
+*.stl
+private/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.venv/
