@@ -49,8 +49,8 @@ python scripts/run_demo.py    # writes results/
 * Mesh checks work on STL style surfaces, not on CAD features or drawing tolerances.
 * ICP needs a scan that starts close to the right position.
 
-## How this was built
+## About this version
 
-Written with an AI coding assistant (Claude) in December 2026 as a general version of testing questions I had worked on. The outside checks above are there so the code does not have to be taken on trust.
+This is a general version, from December 2026, of testing questions I had worked on. The outside checks above are there so the code does not have to be taken on trust.
 
 MIT License.
